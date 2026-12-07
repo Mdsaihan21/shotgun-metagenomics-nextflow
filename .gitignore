@@ -1,0 +1,36 @@
+# Large input data
+raw_data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Kraken2 database
+database/
+
+# Analysis results
+results/
+
+# Nextflow temporary files
+work/
+.nextflow/
+.nextflow.log*
+.nextflow*
+*.command.sh
+*.command.out
+*.command.err
+*.command.log
+*.exitcode
+
+# Logs and backups
+logs/
+backup/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
